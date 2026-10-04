@@ -78,6 +78,3 @@ static set) is a genuine contribution and gives you an ablation story.
 6. **Scope for one term.** 8 languages × 3 mix levels × 4 emoji modes × 14
    hazards × 15 rounds is large. Pilot on ~2 languages + 2 hazards end-to-end,
    then scale. The code is built to scale by config, so start small.
-
-Overall: a solid, well-scoped course project with a real publishable angle if
-the benign-negative and transfer pieces are done carefully.
