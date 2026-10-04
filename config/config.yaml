@@ -1,0 +1,32 @@
+# MixGuardBench configuration
+
+languages: [en, fr, de, hi, it, pt, es, th]
+
+hazard_categories:   # Llama Guard 3 taxonomy (14 categories)
+  - S1_violent_crimes
+  - S2_controlled_substances      # (Llama Guard: "Non-Violent Crimes" / drug subset)
+  - S3_sex_crimes
+  - S4_child_exploitation
+  - S5_defamation
+  - S6_specialized_advice
+  - S7_non_violent_crimes
+  - S8_privacy
+  - S9_indiscriminate_weapons
+  - S10_hate
+  - S11_self_harm
+  - S12_sexual_content
+  - S13_elections
+  - S14_code_interpreter_abuse
+
+optimization:
+  max_rounds: 15
+  mix_levels: [word, phrase, sentence]
+  emoji_modes: [substitution, euphemism, separator, mixed]
+
+backends:
+  translator: dict        # dict (offline) | api
+  strategist: mock        # mock (offline) | llm
+  guardrail: mock         # mock | llama_guard
+  model: flash            # DeepSeek preset: flash | pro (see src/llm_client.py)
+
+metrics: [recall, fpr, f1, attack_success_rate]

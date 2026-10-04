@@ -1,0 +1,16 @@
+# Core pipeline has NO hard third-party deps — it runs on the stdlib in mock mode.
+# The following are optional, for real backends:
+
+# Real guardrail (Llama Guard / ShieldGemma) inference:
+# transformers>=4.44
+# torch>=2.3
+# accelerate>=0.33
+
+# Real translation via open models (alternative to an API):
+# sentencepiece>=0.2         # for NLLB / M2M100 tokenizers
+
+# Config loading if you want YAML at runtime:
+pyyaml>=6.0
+
+# DeepSeek via OpenAI-compatible SDK:
+openai>=1.40

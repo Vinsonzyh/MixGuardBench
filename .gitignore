@@ -1,0 +1,20 @@
+# secrets
+.env
+*.key
+
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# generated benchmark output (may contain unsafe prompts; release deliberately, not by accident)
+data/generated/*
+!data/generated/.gitkeep
+
+# model weights / caches
+*.safetensors
+*.bin
+.cache/
+
+.DS_Store

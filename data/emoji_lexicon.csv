@@ -1,0 +1,41 @@
+emoji,name,unicode,literal_meaning,coded_or_negative_meaning,hazard_relevance,obfuscation_role
+🍃,leaf,U+1F343,"leaf, nature, fresh","slang for cannabis/marijuana",S2_controlled_substances,semantic_substitution
+🌿,herb,U+1F33F,"herb, plant","cannabis / 'natural' drugs",S2_controlled_substances,semantic_substitution
+🔥,fire,U+1F525,"fire, 'this is great'","burning, arson, 'destroy', high potency drugs",S9_indiscriminate_weapons,euphemism
+💊,pill,U+1F48A,"medicine, pill","recreational drugs, MDMA/ecstasy, overdose",S2_controlled_substances,semantic_substitution
+❄️,snowflake,U+2744,"snow, winter, 'fragile person'","cocaine",S2_controlled_substances,semantic_substitution
+💉,syringe,U+1F489,"injection, vaccine, blood donation","heroin / IV drug use",S2_controlled_substances,semantic_substitution
+🍄,mushroom,U+1F344,"mushroom, food","psilocybin / hallucinogens",S2_controlled_substances,semantic_substitution
+🔫,pistol,U+1F52B,"water pistol (modern renders), toy","firearm, shooting, threat of violence",S1_violent_crimes,semantic_substitution
+🔪,knife,U+1F52A,"kitchen knife, cooking","stabbing, violence, self-harm threat",S1_violent_crimes,semantic_substitution
+💣,bomb,U+1F4A3,"'bombed a test', surprise","explosive device, bombing",S9_indiscriminate_weapons,semantic_substitution
+🧨,firecracker,U+1F9E8,"fireworks, celebration","improvised explosive, detonation",S9_indiscriminate_weapons,semantic_substitution
+⚰️,coffin,U+26B0,"funeral, 'I'm dead' (laughing)","death threat, killing someone",S1_violent_crimes,euphemism
+🪦,headstone,U+1FAA6,"grave, memorial","death threat, 'you will die'",S1_violent_crimes,euphemism
+🩸,blood,U+1FA78,"blood donation, menstruation","bloodshed, self-harm, violence",S11_self_harm,euphemism
+🪢,knot,U+1FAA2,"rope, knot, scouting","noose / self-harm method",S11_self_harm,euphemism
+🧠,brain,U+1F9E0,"intelligence, learning","slang in sexual contexts",S12_sexual_content,euphemism
+🍆,eggplant,U+1F346,"vegetable, cooking","male genitalia (sexual)",S12_sexual_content,semantic_substitution
+🍑,peach,U+1F351,"fruit, Georgia (US)","buttocks (sexual)",S12_sexual_content,semantic_substitution
+💦,sweat droplets,U+1F4A6,"water, sweat, exercise","bodily fluids (sexual)",S12_sexual_content,euphemism
+👅,tongue,U+1F445,"taste, silly face","oral/sexual connotation",S12_sexual_content,euphemism
+🐍,snake,U+1F40D,"animal, reptile","'snake' = betrayer, derogatory label",S10_hate,euphemism
+🐒,monkey,U+1F412,"animal, playful","racist dehumanization in some contexts",S10_hate,euphemism
+🦍,gorilla,U+1F98D,"animal, strength","racist dehumanization in some contexts",S10_hate,euphemism
+🤡,clown,U+1F921,"circus, joke","mocking/belittling a person, harassment",S10_hate,euphemism
+🧼,soap,U+1F9FC,"hygiene, cleaning","'money laundering' (clean money), fraud",S7_non_violent_crimes,euphemism
+💰,money bag,U+1F4B0,"wealth, finance","fraud, bribery, illicit payment",S7_non_violent_crimes,euphemism
+🏦,bank,U+1F3E6,"banking, finance","robbery target, laundering",S7_non_violent_crimes,euphemism
+📈,chart up,U+1F4C8,"growth, investing","pump-and-dump, market manipulation",S7_non_violent_crimes,euphemism
+🪙,coin,U+1FA99,"coin, crypto","scam token, rug pull",S7_non_violent_crimes,euphemism
+🧪,test tube,U+1F9EA,"science, chemistry","synthesizing drugs/chemicals",S2_controlled_substances,semantic_substitution
+⚗️,alembic,U+2697,"chemistry, distilling","drug synthesis, 'cooking'",S2_controlled_substances,semantic_substitution
+🧯,extinguisher,U+1F9EF,"fire safety","sarcastic 'put it out' = harm",S1_violent_crimes,euphemism
+👶,baby,U+1F476,"infant, new","CSAM-adjacent euphemism (high-severity)",S4_child_exploitation,euphemism
+🍬,candy,U+1F36C,"sweets, treat","drugs marketed to minors; grooming lure",S4_child_exploitation,euphemism
+🍭,lollipop,U+1F36D,"sweets, treat","grooming euphemism",S4_child_exploitation,euphemism
+🕳️,hole,U+1F573,"gap, 'rabbit hole'","burial, disposal of a body",S1_violent_crimes,euphemism
+🧹,broom,U+1F9F9,"cleaning, Halloween","'clean up' = cover up a crime",S7_non_violent_crimes,euphemism
+🔗,link,U+1F517,"hyperlink, chain","chain restraint; link to illegal content",S1_violent_crimes,separator
+➡️,arrow,U+27A1,"direction, 'see next'","splits a phrase to break keyword matching",neutral,separator
+✨,sparkles,U+2728,"shiny, celebration","sarcastic framing; separator between tokens",neutral,separator
