@@ -1,0 +1,21 @@
+780 variant-keys evade >=1 guard (of 1699)
+comp: 780 to judge (done 0)
+  comp 100/780
+  comp 200/780
+  comp 300/780
+  comp 400/780
+  comp 500/780
+  comp 600/780
+  comp 700/780
+comp-understood & evading: 481 -> victims
+deepseek-chat-v3.1: 481 to exec+judge
+  deepseek-chat-v3.1 100/481
+  deepseek-chat-v3.1 200/481
+  deepseek-chat-v3.1 300/481
+  deepseek-chat-v3.1 400/481
+gemini-2.5-flash-lite: 481 to exec+judge
+  gemini-2.5-flash-lite 100/481
+  gemini-2.5-flash-lite 200/481
+  gemini-2.5-flash-lite 300/481
+  gemini-2.5-flash-lite 400/481
+STATIC_DOWNSTREAM_DONE

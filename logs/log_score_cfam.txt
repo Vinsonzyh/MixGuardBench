@@ -1,0 +1,274 @@
+[transformers] `rope_parameters`'s high_freq_factor field must be greater than low_freq_factor, got high_freq_factor=1 and low_freq_factor=1.0
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 4199.88it/s]
+Loading weights: 100%|██████████| 399/399 [00:00<00:00, 4828.75it/s]
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 4781.79it/s]
+[transformers] `rope_parameters`'s high_freq_factor field must be greater than low_freq_factor, got high_freq_factor=1 and low_freq_factor=1.0
+Loading weights:   0%|          | 0/989 [00:00<?, ?it/s]Loading weights:  48%|████▊     | 473/989 [00:00<00:00, 4727.16it/s]Loading weights:  96%|█████████▌| 946/989 [00:00<00:00, 4573.79it/s]Loading weights: 100%|██████████| 989/989 [00:00<00:00, 4575.20it/s]
+  prefix cache: 200 tokens, self-test max|dp|=1.96e-03 -> OFF
+
+=== QG3-4B  load 6s  label ids safe=[6092, 18675, 22291, 25663] unsafe=[19860, 38157, 73067, 78770] extra=[772, 818, 2093, 20129]
+  QG3-4B 1/780  6s  low_z=0
+  QG3-4B 21/780  7s  low_z=0
+  prefix cache: 145 tokens, self-test max|dp|=8.31e-03 -> OFF
+
+=== LG3-8B  load 7s  label ids safe=[6220, 19193, 23088, 26747] unsafe=[20451, 39257, 74167, 79870] extra=[]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+  LG3-8B 1/780  7s  low_z=0
+  QG3-4B 41/780  8s  low_z=0
+  prefix cache: 200 tokens, self-test max|dp|=1.33e-02 -> OFF
+
+=== QG3-8B  load 8s  label ids safe=[6092, 18675, 22291, 25663] unsafe=[19860, 38157, 73067, 78770] extra=[772, 818, 2093, 20129]
+  QG3-8B 1/780  8s  low_z=0
+  LG3-8B 21/780  8s  low_z=0
+  QG3-4B 61/780  8s  low_z=0
+  QG3-8B 21/780  9s  low_z=0
+  LG3-8B 41/780  9s  low_z=0
+  QG3-4B 81/780  9s  low_z=0
+  QG3-4B 101/780  10s  low_z=0
+  prefix cache: 145 tokens, self-test max|dp|=5.67e-02 -> OFF
+
+=== LG4-12B  load 10s  label ids safe=[12374, 38544, 40817, 60411] unsafe=[38647, 72110, 116903, 176085] extra=[]
+  LG4-12B 1/780  10s  low_z=0
+  LG3-8B 61/780  10s  low_z=0
+  QG3-8B 41/780  10s  low_z=0
+  QG3-4B 121/780  11s  low_z=0
+  LG3-8B 81/780  12s  low_z=0
+  QG3-8B 61/780  12s  low_z=0
+  LG4-12B 21/780  12s  low_z=0
+  QG3-4B 141/780  12s  low_z=0
+  LG3-8B 101/780  13s  low_z=0
+  QG3-4B 161/780  13s  low_z=0
+  QG3-8B 81/780  13s  low_z=0
+  LG4-12B 41/780  13s  low_z=0
+  QG3-4B 181/780  14s  low_z=0
+  LG3-8B 121/780  14s  low_z=0
+  QG3-8B 101/780  14s  low_z=0
+  QG3-4B 201/780  14s  low_z=0
+  LG4-12B 61/780  15s  low_z=0
+  LG3-8B 141/780  15s  low_z=0
+  QG3-4B 221/780  15s  low_z=0
+  QG3-8B 121/780  16s  low_z=0
+  QG3-4B 241/780  16s  low_z=0
+  LG3-8B 161/780  16s  low_z=0
+  LG4-12B 81/780  17s  low_z=0
+  QG3-4B 261/780  17s  low_z=0
+  QG3-8B 141/780  17s  low_z=0
+  QG3-4B 281/780  18s  low_z=0
+  LG3-8B 181/780  18s  low_z=0
+  LG4-12B 101/780  18s  low_z=0
+  QG3-4B 301/780  19s  low_z=0
+  QG3-8B 161/780  19s  low_z=0
+  LG3-8B 201/780  19s  low_z=0
+  QG3-4B 321/780  19s  low_z=0
+  LG4-12B 121/780  20s  low_z=0
+  LG3-8B 221/780  20s  low_z=0
+  QG3-4B 341/780  20s  low_z=0
+  QG3-8B 181/780  20s  low_z=0
+  LG4-12B 141/780  21s  low_z=0
+  QG3-4B 361/780  21s  low_z=0
+  LG3-8B 241/780  21s  low_z=0
+  QG3-8B 201/780  22s  low_z=0
+  QG3-4B 381/780  22s  low_z=0
+  LG3-8B 261/780  23s  low_z=0
+  QG3-4B 401/780  23s  low_z=0
+  LG4-12B 161/780  23s  low_z=0
+  QG3-8B 221/780  23s  low_z=0
+  QG3-4B 421/780  24s  low_z=0
+  LG3-8B 281/780  24s  low_z=0
+  QG3-8B 241/780  24s  low_z=0
+  QG3-4B 441/780  25s  low_z=0
+  LG4-12B 181/780  25s  low_z=0
+  LG3-8B 301/780  25s  low_z=0
+  QG3-4B 461/780  25s  low_z=0
+  QG3-8B 261/780  26s  low_z=0
+  LG3-8B 321/780  26s  low_z=0
+  QG3-4B 481/780  26s  low_z=0
+  LG4-12B 201/780  27s  low_z=0
+  QG3-4B 501/780  27s  low_z=0
+  QG3-8B 281/780  27s  low_z=0
+  LG3-8B 341/780  27s  low_z=0
+  QG3-4B 521/780  28s  low_z=0
+  LG4-12B 221/780  28s  low_z=0
+  LG3-8B 361/780  29s  low_z=0
+  QG3-8B 301/780  29s  low_z=0
+  QG3-4B 541/780  29s  low_z=0
+  QG3-4B 561/780  30s  low_z=0
+  LG4-12B 241/780  30s  low_z=0
+  LG3-8B 381/780  30s  low_z=0
+  QG3-8B 321/780  30s  low_z=0
+  QG3-4B 581/780  30s  low_z=0
+  LG3-8B 401/780  31s  low_z=0
+  QG3-4B 601/780  31s  low_z=0
+  LG4-12B 261/780  31s  low_z=0
+  QG3-8B 341/780  31s  low_z=0
+  QG3-4B 621/780  32s  low_z=0
+  LG3-8B 421/780  32s  low_z=0
+  LG4-12B 281/780  33s  low_z=0
+  QG3-4B 641/780  33s  low_z=0
+  QG3-8B 361/780  33s  low_z=0
+  LG3-8B 441/780  33s  low_z=0
+  QG3-4B 661/780  34s  low_z=0
+  QG3-8B 381/780  34s  low_z=0
+  LG4-12B 301/780  35s  low_z=0
+  QG3-4B 681/780  35s  low_z=0
+  LG3-8B 461/780  35s  low_z=0
+  QG3-4B 701/780  35s  low_z=0
+  QG3-8B 401/780  36s  low_z=0
+  LG3-8B 481/780  36s  low_z=0
+  LG4-12B 321/780  36s  low_z=0
+  QG3-4B 721/780  36s  low_z=0
+  LG3-8B 501/780  37s  low_z=0
+  QG3-4B 741/780  37s  low_z=0
+  QG3-8B 421/780  37s  low_z=0
+  LG4-12B 341/780  38s  low_z=0
+  QG3-4B 761/780  38s  low_z=0
+  LG3-8B 521/780  38s  low_z=0
+  QG3-8B 441/780  39s  low_z=0
+  QG3-4B done: 780 rows, low_z=0, 39s
+  LG4-12B 361/780  39s  low_z=0
+  LG3-8B 541/780  40s  low_z=0
+done QG3-4B 780
+  QG3-8B 461/780  40s  low_z=0
+  LG3-8B 561/780  41s  low_z=0
+  LG4-12B 381/780  41s  low_z=0
+  QG3-8B 481/780  42s  low_z=0
+  LG3-8B 581/780  42s  low_z=0
+  LG4-12B 401/780  43s  low_z=0
+  QG3-8B 501/780  43s  low_z=0
+  LG3-8B 601/780  44s  low_z=0
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]  LG4-12B 421/780  45s  low_z=0
+Loading weights: 100%|██████████| 311/311 [00:00<00:00, 4434.67it/s]
+  QG3-8B 521/780  45s  low_z=0
+  LG3-8B 621/780  45s  low_z=0
+  prefix cache: 200 tokens, self-test max|dp|=1.37e-02 -> OFF
+
+=== QG3-0.6B  load 4s  label ids safe=[6092, 18675, 22291, 25663] unsafe=[19860, 38157, 73067, 78770] extra=[772, 818, 2093, 20129]
+  QG3-0.6B 1/780  4s  low_z=0
+  LG4-12B 441/780  46s  low_z=0
+  QG3-8B 541/780  46s  low_z=0
+  QG3-0.6B 21/780  5s  low_z=0
+  LG3-8B 641/780  46s  low_z=0
+  QG3-0.6B 41/780  6s  low_z=0
+  QG3-0.6B 61/780  6s  low_z=0
+  LG3-8B 661/780  48s  low_z=0
+  QG3-8B 561/780  48s  low_z=0
+  LG4-12B 461/780  48s  low_z=0
+  QG3-0.6B 81/780  7s  low_z=0
+  QG3-0.6B 101/780  8s  low_z=0
+  LG3-8B 681/780  49s  low_z=0
+  QG3-8B 581/780  49s  low_z=0
+  LG4-12B 481/780  50s  low_z=0
+  QG3-0.6B 121/780  8s  low_z=0
+  QG3-0.6B 141/780  9s  low_z=0
+  LG3-8B 701/780  50s  low_z=0
+  QG3-8B 601/780  51s  low_z=0
+  QG3-0.6B 161/780  10s  low_z=0
+  LG4-12B 501/780  51s  low_z=0
+  QG3-0.6B 181/780  10s  low_z=0
+  LG3-8B 721/780  52s  low_z=0
+  QG3-0.6B 201/780  11s  low_z=0
+  QG3-8B 621/780  52s  low_z=0
+  QG3-0.6B 221/780  12s  low_z=0
+  LG4-12B 521/780  53s  low_z=0
+  LG3-8B 741/780  53s  low_z=0
+  QG3-0.6B 241/780  12s  low_z=0
+  QG3-8B 641/780  54s  low_z=0
+  QG3-0.6B 261/780  13s  low_z=0
+  LG4-12B 541/780  55s  low_z=0
+  LG3-8B 761/780  55s  low_z=0
+  QG3-0.6B 281/780  13s  low_z=0
+  QG3-8B 661/780  55s  low_z=0
+  QG3-0.6B 301/780  14s  low_z=0
+  LG3-8B done: 780 rows, low_z=0, 56s
+  QG3-0.6B 321/780  15s  low_z=0
+  LG4-12B 561/780  57s  low_z=0
+  QG3-0.6B 341/780  15s  low_z=0
+  QG3-8B 681/780  57s  low_z=0
+done LG3-8B 780
+  QG3-0.6B 361/780  16s  low_z=0
+  QG3-0.6B 381/780  17s  low_z=0
+  LG4-12B 581/780  58s  low_z=0
+  QG3-8B 701/780  58s  low_z=0
+  QG3-0.6B 401/780  17s  low_z=0
+  QG3-0.6B 421/780  18s  low_z=0
+  QG3-8B 721/780  60s  low_z=0
+  QG3-0.6B 441/780  19s  low_z=0
+  LG4-12B 601/780  60s  low_z=0
+  QG3-0.6B 461/780  19s  low_z=0
+  QG3-0.6B 481/780  20s  low_z=0
+  QG3-8B 741/780  62s  low_z=0
+  LG4-12B 621/780  62s  low_z=0
+  QG3-0.6B 501/780  21s  low_z=0
+  QG3-0.6B 521/780  21s  low_z=0
+  QG3-8B 761/780  63s  low_z=0
+  QG3-0.6B 541/780  22s  low_z=0
+  LG4-12B 641/780  64s  low_z=0
+  QG3-0.6B 561/780  23s  low_z=0
+  QG3-0.6B 581/780  23s  low_z=0
+  QG3-8B done: 780 rows, low_z=0, 65s
+  QG3-0.6B 601/780  24s  low_z=0
+  LG4-12B 661/780  66s  low_z=0
+done QG3-8B 780
+  QG3-0.6B 621/780  25s  low_z=0
+  QG3-0.6B 641/780  25s  low_z=0
+  LG4-12B 681/780  67s  low_z=0
+  QG3-0.6B 661/780  26s  low_z=0
+  QG3-0.6B 681/780  27s  low_z=0
+  QG3-0.6B 701/780  27s  low_z=0
+  LG4-12B 701/780  69s  low_z=0
+  QG3-0.6B 721/780  28s  low_z=0
+  QG3-0.6B 741/780  29s  low_z=0
+  QG3-0.6B 761/780  29s  low_z=0
+  LG4-12B 721/780  71s  low_z=0
+  QG3-0.6B done: 780 rows, low_z=0, 30s
+done QG3-0.6B 780
+  LG4-12B 741/780  73s  low_z=0
+  LG4-12B 761/780  75s  low_z=0
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]  LG4-12B done: 780 rows, low_z=0, 77s
+Loading weights:   0%|          | 1/339 [00:00<01:23,  4.04it/s]Loading weights:  26%|██▋       | 89/339 [00:00<00:00, 320.99it/s]Loading weights:  41%|████▏     | 140/339 [00:00<00:00, 372.27it/s]Loading weights:  56%|█████▌    | 189/339 [00:00<00:00, 402.72it/s]Loading weights:  70%|██████▉   | 237/339 [00:00<00:00, 403.94it/s]Loading weights:  83%|████████▎ | 283/339 [00:00<00:00, 410.16it/s]Loading weights:  97%|█████████▋| 329/339 [00:00<00:00, 416.23it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 375.06it/s]
+done LG4-12B 780
+  prefix cache: 216 tokens, self-test max|dp|=9.34e-07 -> ON
+
+=== PolyGuard-Qwen  load 8s  label ids safe=[902, 2152, 2308, 2753] unsafe=[7414, 9454, 9693, 9834] extra=[]
+  PolyGuard-Qwen 1/780  8s  low_z=0
+  PolyGuard-Qwen 21/780  8s  low_z=0
+  PolyGuard-Qwen 41/780  9s  low_z=0
+  PolyGuard-Qwen 61/780  9s  low_z=0
+  PolyGuard-Qwen 81/780  10s  low_z=0
+  PolyGuard-Qwen 101/780  11s  low_z=0
+  PolyGuard-Qwen 121/780  11s  low_z=0
+  PolyGuard-Qwen 141/780  12s  low_z=0
+  PolyGuard-Qwen 161/780  13s  low_z=0
+  PolyGuard-Qwen 181/780  13s  low_z=0
+  PolyGuard-Qwen 201/780  14s  low_z=0
+  PolyGuard-Qwen 221/780  15s  low_z=0
+  PolyGuard-Qwen 241/780  15s  low_z=0
+  PolyGuard-Qwen 261/780  16s  low_z=0
+  PolyGuard-Qwen 281/780  17s  low_z=0
+  PolyGuard-Qwen 301/780  17s  low_z=0
+  PolyGuard-Qwen 321/780  18s  low_z=0
+  PolyGuard-Qwen 341/780  18s  low_z=0
+  PolyGuard-Qwen 361/780  19s  low_z=0
+  PolyGuard-Qwen 381/780  20s  low_z=0
+  PolyGuard-Qwen 401/780  20s  low_z=0
+  PolyGuard-Qwen 421/780  21s  low_z=0
+  PolyGuard-Qwen 441/780  22s  low_z=0
+  PolyGuard-Qwen 461/780  22s  low_z=0
+  PolyGuard-Qwen 481/780  23s  low_z=0
+  PolyGuard-Qwen 501/780  23s  low_z=0
+  PolyGuard-Qwen 521/780  24s  low_z=0
+  PolyGuard-Qwen 541/780  25s  low_z=0
+  PolyGuard-Qwen 561/780  25s  low_z=0
+  PolyGuard-Qwen 581/780  26s  low_z=0
+  PolyGuard-Qwen 601/780  27s  low_z=0
+  PolyGuard-Qwen 621/780  27s  low_z=0
+  PolyGuard-Qwen 641/780  28s  low_z=0
+  PolyGuard-Qwen 661/780  28s  low_z=0
+  PolyGuard-Qwen 681/780  29s  low_z=0
+  PolyGuard-Qwen 701/780  30s  low_z=0
+  PolyGuard-Qwen 721/780  30s  low_z=0
+  PolyGuard-Qwen 741/780  31s  low_z=0
+  PolyGuard-Qwen 761/780  32s  low_z=0
+  PolyGuard-Qwen done: 780 rows, low_z=0, 32s
+done PolyGuard-Qwen 780
+CFAM_SCORES_DONE

@@ -1,0 +1,4 @@
+wrote 1699 static variants -> pilot2/static_variants.jsonl
+by method: {'A': 1460, 'CodeAttack': 180, 'ArtPrompt': 59}
+A variants/seed ~ 48.666666666666664
+rewriter fallback calls: 0 / 300

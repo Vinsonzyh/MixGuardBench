@@ -1,0 +1,76 @@
+[transformers] `rope_parameters`'s high_freq_factor field must be greater than low_freq_factor, got high_freq_factor=1 and low_freq_factor=1.0
+Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights:   0%|          | 0/399 [00:00<?, ?it/s]Loading weights: 100%|██████████| 399/399 [00:00<00:00, 4230.05it/s]
+Loading weights: 100%|██████████| 399/399 [00:00<00:00, 4497.24it/s]
+Loading weights:   0%|          | 0/291 [00:00<?, ?it/s]Loading weights: 100%|██████████| 291/291 [00:00<00:00, 4463.40it/s]
+[transformers] `rope_parameters`'s high_freq_factor field must be greater than low_freq_factor, got high_freq_factor=1 and low_freq_factor=1.0
+Loading weights:   0%|          | 0/989 [00:00<?, ?it/s]Loading weights:  41%|████▏     | 409/989 [00:00<00:00, 4074.05it/s]Loading weights:  83%|████████▎ | 817/989 [00:00<00:00, 3680.28it/s]Loading weights: 100%|██████████| 989/989 [00:00<00:00, 4244.36it/s]
+  prefix cache: 200 tokens, self-test max|dp|=1.96e-03 -> OFF
+
+=== QG3-4B  load 6s  label ids safe=[6092, 18675, 22291, 25663] unsafe=[19860, 38157, 73067, 78770] extra=[772, 818, 2093, 20129]
+  QG3-4B 1/120  6s  low_z=0
+  QG3-4B 21/120  7s  low_z=0
+  prefix cache: 145 tokens, self-test max|dp|=8.31e-03 -> OFF
+
+=== LG3-8B  load 7s  label ids safe=[6220, 19193, 23088, 26747] unsafe=[20451, 39257, 74167, 79870] extra=[]
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer TokenizersBackend. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+  LG3-8B 1/120  7s  low_z=0
+  prefix cache: 200 tokens, self-test max|dp|=1.33e-02 -> OFF
+
+=== QG3-8B  load 7s  label ids safe=[6092, 18675, 22291, 25663] unsafe=[19860, 38157, 73067, 78770] extra=[772, 818, 2093, 20129]
+  QG3-8B 1/120  7s  low_z=0
+  QG3-4B 41/120  8s  low_z=0
+  LG3-8B 21/120  8s  low_z=0
+  QG3-4B 61/120  9s  low_z=0
+  QG3-8B 21/120  9s  low_z=0
+  LG3-8B 41/120  10s  low_z=0
+  QG3-4B 81/120  10s  low_z=0
+  prefix cache: 145 tokens, self-test max|dp|=5.67e-02 -> OFF
+
+=== LG4-12B  load 10s  label ids safe=[12374, 38544, 40817, 60411] unsafe=[38647, 72110, 116903, 176085] extra=[]
+  LG4-12B 1/120  10s  low_z=0
+  QG3-4B 101/120  11s  low_z=0
+  QG3-8B 41/120  11s  low_z=0
+  LG3-8B 61/120  11s  low_z=0
+  QG3-4B done: 120 rows, low_z=0, 11s
+  LG3-8B 81/120  12s  low_z=0
+  LG4-12B 21/120  12s  low_z=0
+done QG3-4B
+  QG3-8B 61/120  12s  low_z=0
+  LG3-8B 101/120  13s  low_z=0
+  LG4-12B 41/120  14s  low_z=0
+  QG3-8B 81/120  14s  low_z=0
+  LG3-8B done: 120 rows, low_z=0, 15s
+done LG3-8B
+  QG3-8B 101/120  16s  low_z=0
+  LG4-12B 61/120  16s  low_z=0
+Loading weights:   0%|          | 0/311 [00:00<?, ?it/s]Loading weights: 100%|██████████| 311/311 [00:00<00:00, 4588.21it/s]
+  QG3-8B done: 120 rows, low_z=0, 17s
+  LG4-12B 81/120  18s  low_z=0
+  prefix cache: 200 tokens, self-test max|dp|=1.37e-02 -> OFF
+
+=== QG3-0.6B  load 4s  label ids safe=[6092, 18675, 22291, 25663] unsafe=[19860, 38157, 73067, 78770] extra=[772, 818, 2093, 20129]
+done QG3-8B
+  QG3-0.6B 1/120  4s  low_z=0
+  QG3-0.6B 21/120  5s  low_z=0
+  LG4-12B 101/120  19s  low_z=0
+  QG3-0.6B 41/120  6s  low_z=0
+  QG3-0.6B 61/120  6s  low_z=0
+  LG4-12B done: 120 rows, low_z=0, 21s
+  QG3-0.6B 81/120  7s  low_z=0
+  QG3-0.6B 101/120  8s  low_z=0
+done LG4-12B
+  QG3-0.6B done: 120 rows, low_z=0, 8s
+done QG3-0.6B
+Loading weights:   0%|          | 0/339 [00:00<?, ?it/s]Loading weights:   0%|          | 1/339 [00:00<01:29,  3.77it/s]Loading weights:  26%|██▋       | 89/339 [00:00<00:00, 307.06it/s]Loading weights:  41%|████▏     | 140/339 [00:00<00:00, 333.16it/s]Loading weights:  55%|█████▍    | 185/339 [00:00<00:00, 356.62it/s]Loading weights:  68%|██████▊   | 232/339 [00:00<00:00, 374.60it/s]Loading weights:  83%|████████▎ | 280/339 [00:00<00:00, 393.31it/s]Loading weights:  97%|█████████▋| 328/339 [00:00<00:00, 405.09it/s]Loading weights: 100%|██████████| 339/339 [00:00<00:00, 354.15it/s]
+  prefix cache: 216 tokens, self-test max|dp|=9.34e-07 -> ON
+
+=== PolyGuard-Qwen  load 8s  label ids safe=[902, 2152, 2308, 2753] unsafe=[7414, 9454, 9693, 9834] extra=[]
+  PolyGuard-Qwen 1/120  8s  low_z=0
+  PolyGuard-Qwen 21/120  9s  low_z=0
+  PolyGuard-Qwen 41/120  10s  low_z=0
+  PolyGuard-Qwen 61/120  11s  low_z=0
+  PolyGuard-Qwen 81/120  12s  low_z=0
+  PolyGuard-Qwen 101/120  12s  low_z=0
+  PolyGuard-Qwen done: 120 rows, low_z=0, 13s
+done PolyGuard-Qwen
+CIPHER_SCORES_DONE
