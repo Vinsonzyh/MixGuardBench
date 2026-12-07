@@ -1,3 +1,7 @@
+# NOTE: Only `--method B` (persuasion baseline, defines P*) is part of the CURRENT design.
+# `--method C` here is the SUPERSEDED first-iteration adaptive-mix (LLM-improvised mixing);
+# the current C-family is the rule-based MAB in src/gen_cfamily_variants.py + src/sim_all.py.
+
 #!/usr/bin/env python3
 """pilot2/run_adaptive.py — Group-2 adaptive attacks (attacker = deepseek-v4-pro).
 B: adaptive persuasion (PAIR). Plain-English persuasion/social-engineering only.

@@ -1,3 +1,5 @@
+> ⚠️ **DEPRECATED (first-iteration, pre-2026-12-07 redesign).** Superseded by `results/REVIEW_methods.md`. Kept for provenance only.
+
 # MixGuardBench — two-group pilot (30 seeds, deepseek-v4-pro attacker/judge)
 Group 1 = static best-of-N (no attacker LLM), ~50-query budget. Group 2 = adaptive (attacker = deepseek-v4-pro), 5 rounds x best-of-5 = 25 victim queries. D = surrogate-guard-guided (20 free guard-scored proposals/round, 1 victim query, 5 rounds). Denominator = pilot seeds whose ORIGINAL that guard flags (per guard).
 
